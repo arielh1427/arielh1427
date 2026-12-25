@@ -12,4 +12,4 @@ I'm a third-year Commerce student at the **University of Toronto**, specializing
 - Skills: Python, SQL, Excel 
 
 ## 📫 Connect with Me
-[LinkedIn](https://linkedin.com/in/yourname) | ari.huang@mail.utoronto.ca
+[LinkedIn](https://linkedin.com/in/arielhuang06) | ari.huang@mail.utoronto.ca
